@@ -17,6 +17,6 @@ La migración incluida crea la base de datos y las tablas, **sin insertar datos*
 ## 📦 Clonar el repositorio
 
 ```bash
-git clone https://github.com/<tu-usuario>/<tu-repo>.git
-cd <tu-repo>
+git clone [https://github.com/PacoChinchay/CavoshCafe_API.git]
+CavoshCafe_API
 dotnet restore
